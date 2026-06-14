@@ -1,0 +1,123 @@
+[16:38:23] 🎭 Arlequin started. Watching 172.18.0.2:80
+[16:38:23] ✅ 172.18.0.2:80 is OPEN
+[16:38:28] ✅ 172.18.0.2:80 is OPEN
+[16:38:33] ✅ 172.18.0.2:80 is OPEN
+[16:39:17] 🎭 Arlequin started. Watching 172.18.0.2
+[16:39:33] ❌ Target lost (1/3)
+[16:39:40] ❌ Target lost (2/3)
+[16:39:45] 🟡 Connection restored (after 2 failures)
+[16:40:09] 🎭 Arlequin started. Watching 172.18.0.2
+[16:40:15] ❌ Target lost (1/3)
+[16:40:21] ❌ Target lost (2/3)
+[16:40:27] ❌ Target lost (3/3)
+[16:40:27] 🚨 CRITICAL: Target unreachable! Alerting Ereb...
+[16:40:33] ❌ Target lost (1/3)
+[16:40:39] ❌ Target lost (2/3)
+[16:40:45] ❌ Target lost (3/3)
+[16:40:45] 🚨 CRITICAL: Target unreachable! Alerting Ereb...
+[16:45:15] 🎭 Arlequin started. Watching 172.18.0.2
+[16:45:41] ❌ Target lost (1/3)
+[16:45:47] ❌ Target lost (2/3)
+[16:45:53] ❌ Target lost (3/3)
+[16:45:53] 🚨 CRITICAL: Target unreachable! Alerting Ereb...
+[16:46:05] 🎭 Arlequin started. Watching 172.18.0.2
+[16:46:06] ❌ Target lost (1/3)
+[16:46:12] ❌ Target lost (2/3)
+[16:46:18] ❌ Target lost (3/3)
+[16:46:18] 🚨 CRITICAL: Target unreachable! Alerting Ereb...
+[16:46:24] ❌ Target lost (1/3)
+[16:46:30] ❌ Target lost (2/3)
+[16:46:36] ❌ Target lost (3/3)
+[16:46:36] 🚨 CRITICAL: Target unreachable! Alerting Ereb...
+[16:46:47] ❌ Target lost (1/3)
+[16:46:52] 🟡 Connection restored. Fingerprinting...
+[16:56:38] 🎭 Arlequin started. Multi-target mode.
+[16:56:39] 👁️  Watching 172.18.0.2
+[16:58:45] ❌ 172.18.0.2 lost (1/3)
+[16:58:51] ❌ 172.18.0.2 lost (2/3)
+[16:58:57] ❌ 172.18.0.2 lost (3/3)
+[16:58:57] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[16:59:03] ❌ 172.18.0.2 lost (1/3)
+[16:59:09] ❌ 172.18.0.2 lost (2/3)
+[16:59:15] ❌ 172.18.0.2 lost (3/3)
+[16:59:15] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[16:59:21] ❌ 172.18.0.2 lost (1/3)
+[16:59:27] ❌ 172.18.0.2 lost (2/3)
+[16:59:33] ❌ 172.18.0.2 lost (3/3)
+[16:59:33] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[16:59:40] 🎭 Arlequin started. Multi-target mode.
+[16:59:40] 👁️  Watching 172.18.0.2
+[16:59:41] ❌ 172.18.0.2 lost (1/3)
+[16:59:47] ❌ 172.18.0.2 lost (2/3)
+[16:59:51] ❌ 172.18.0.2 lost (1/3)
+[16:59:53] ❌ 172.18.0.2 lost (3/3)
+[16:59:53] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[16:59:57] ❌ 172.18.0.2 lost (2/3)
+[17:00:02] 🟡 172.18.0.2 restored. Deep fingerprinting...
+[17:16:32] 🎭 Arlequin started. Multi-target mode.
+[17:16:32] 🧠 Loading threat memory...
+[17:16:32] 👁️  Watching 172.18.0.2
+[17:16:32] 📚 Loaded 0 known threats
+[17:16:58] ❌ 172.18.0.2 lost (1/3)
+[17:17:04] ❌ 172.18.0.2 lost (2/3)
+[17:17:10] ❌ 172.18.0.2 lost (3/3)
+[17:17:10] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:17:28] ❌ 172.18.0.2 lost (1/3)
+[17:17:34] ❌ 172.18.0.2 lost (2/3)
+[17:17:39] 🟡 172.18.0.2 restored. Deep fingerprinting...
+[17:24:01] ❌ 172.18.0.2 lost (1/3)
+[17:24:07] ❌ 172.18.0.2 lost (2/3)
+[17:24:13] ❌ 172.18.0.2 lost (3/3)
+[17:24:13] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:24:32] ❌ 172.18.0.2 lost (1/3)
+[17:24:38] ❌ 172.18.0.2 lost (2/3)
+[17:24:44] ❌ 172.18.0.2 lost (3/3)
+[17:24:44] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:25:03] ❌ 172.18.0.2 lost (1/3)
+[17:25:09] ❌ 172.18.0.2 lost (2/3)
+[17:25:15] ❌ 172.18.0.2 lost (3/3)
+[17:25:15] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:29:32] 🎭 Arlequin started. Multi-target mode.
+[17:29:32] 👁️  Watching 172.18.0.2
+[17:29:32] 🧠 Loading threat memory...
+[17:29:32] 📚 Loaded 0 known threats
+[17:31:03] ❌ 172.18.0.2 lost (1/3)
+[17:31:09] ❌ 172.18.0.2 lost (2/3)
+[17:31:15] ❌ 172.18.0.2 lost (3/3)
+[17:31:15] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:36:02] 🎭 Arlequin started. Multi-target mode.
+[17:36:02] 🧠 Loading threat memory...
+[17:36:02] 📚 Loaded 0 known threats
+[17:36:02] 👁️  Watching 172.18.0.2
+[17:36:19] 🎭 Arlequin started. Multi-target mode.
+[17:36:19] 🧠 Loading threat memory...
+[17:36:19] 📚 Loaded 0 known threats
+[17:36:19] 👁️  Watching 172.18.0.2
+[17:37:10] 🎭 Arlequin started. Multi-target mode.
+[17:37:10] 🧠 Loading threat memory...
+[17:37:10] 📚 Loaded 0 known threats
+[17:37:10] 👁️  Watching 172.18.0.2
+[17:37:26] ❌ 172.18.0.2 lost (1/3)
+[17:37:32] ❌ 172.18.0.2 lost (2/3)
+[17:37:38] ❌ 172.18.0.2 lost (3/3)
+[17:37:38] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:37:38] 📚 New threat recorded: 172.18.0.2
+[17:38:01] ❌ 172.18.0.2 lost (1/3)
+[17:38:07] ❌ 172.18.0.2 lost (2/3)
+[17:38:13] ❌ 172.18.0.2 lost (3/3)
+[17:38:13] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:38:13] 📚 Threat 172.18.0.2 updated (count: 2)
+[17:38:33] ❌ 172.18.0.2 lost (1/3)
+[17:38:39] ❌ 172.18.0.2 lost (2/3)
+[17:38:45] ❌ 172.18.0.2 lost (3/3)
+[17:38:45] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:38:45] 📚 Threat 172.18.0.2 updated (count: 3)
+[17:39:04] ❌ 172.18.0.2 lost (1/3)
+[17:39:10] ❌ 172.18.0.2 lost (2/3)
+[17:39:16] ❌ 172.18.0.2 lost (3/3)
+[17:39:16] 🚨 CRITICAL: 172.18.0.2 unreachable! Alerting Ereb...
+[17:39:16] 📚 Threat 172.18.0.2 updated (count: 4)
+[18:23:42] 🎭 Arlequin started. Multi-target mode.
+[18:23:42] 🧠 Loading threat memory...
+[18:23:42] 📚 Loaded 1 known threats
+[18:23:42] 👁️  Watching 172.18.0.2

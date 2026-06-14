@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+=== FINGERPRINT: 2026-04-09 17:00:02 ===
+TARGET: 172.18.0.2
+
+[HTTP HEADERS]
+  HTTP/1.1 200 OK
+  Server: nginx/1.29.8
+  Date: Thu, 09 Apr 2026 17:00:02 GMT
+  Content-Type: text/html
+  Content-Length: 896
+  Last-Modified: Tue, 07 Apr 2026 12:09:53 GMT
+  Connection: close
+  ETag: "69d4f411-380"
+  Accept-Ranges: bytes
+  
+
+[TTL GUESS]
+TTL=64
+
+[QUICK PORT SCAN]
+  🔓 Port 80 OPEN
+=== END ===
+
+=== FINGERPRINT: 2026-04-09 17:17:39 ===
+TARGET: 172.18.0.2
+
+[HTTP HEADERS]
+  HTTP/1.1 200 OK
+  Server: nginx/1.29.8
+  Date: Thu, 09 Apr 2026 17:17:39 GMT
+  Content-Type: text/html
+  Content-Length: 896
+  Last-Modified: Tue, 07 Apr 2026 12:09:53 GMT
+  Connection: close
+  ETag: "69d4f411-380"
+  Accept-Ranges: bytes
+  
+
+[TTL GUESS]
+TTL=64
+
+[QUICK PORT SCAN]
+  🔓 Port 80 OPEN
+=== END ===

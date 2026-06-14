@@ -1,0 +1,662 @@
+[
+  {
+    "gen": 1,
+    "fitness": 10.85,
+    "weights": {
+      "opens": 522,
+      "king_to_empty": 69,
+      "opens_foundation": 179,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 241,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 2,
+    "fitness": 11.999999999999998,
+    "weights": {
+      "opens": 522,
+      "king_to_empty": 69,
+      "opens_foundation": 179,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 241,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 5,
+    "fitness": 12.4,
+    "weights": {
+      "opens": 500,
+      "king_to_empty": 69,
+      "opens_foundation": 176,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 15,
+    "fitness": 12.949999999999998,
+    "weights": {
+      "opens": 500,
+      "king_to_empty": 69,
+      "opens_foundation": 155,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 17,
+    "fitness": 14.249999999999998,
+    "weights": {
+      "opens": 455,
+      "king_to_empty": 63,
+      "opens_foundation": 159,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 45,
+    "fitness": 17.599999999999998,
+    "weights": {
+      "opens": 455,
+      "king_to_empty": 63,
+      "opens_foundation": 159,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 73,
+    "fitness": 23.5,
+    "weights": {
+      "opens": 455,
+      "king_to_empty": 72,
+      "opens_foundation": 159,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 171,
+    "fitness": 24.1,
+    "weights": {
+      "opens": 455,
+      "king_to_empty": 72,
+      "opens_foundation": 159,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 26,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 400,
+    "fitness": 24.5,
+    "weights": {
+      "opens": 466,
+      "king_to_empty": 72,
+      "opens_foundation": 159,
+      "waste_to_foundation": 209,
+      "waste_to_tableau_hidden": 270,
+      "waste_to_tableau": 51,
+      "normal_move": 28,
+      "draw": 5
+    }
+  },
+  {
+    "gen": 6,
+    "fitness": 10.55,
+    "weights": {
+      "opens": 297,
+      "king_to_empty": 415,
+      "opens_foundation": 188,
+      "waste_to_foundation": 326,
+      "waste_to_tableau_hidden": 214,
+      "waste_to_tableau": 175,
+      "normal_move": 121,
+      "draw": 23
+    }
+  },
+  {
+    "gen": 10,
+    "fitness": 12.699999999999998,
+    "weights": {
+      "opens": 297,
+      "king_to_empty": 415,
+      "opens_foundation": 188,
+      "waste_to_foundation": 344,
+      "waste_to_tableau_hidden": 214,
+      "waste_to_tableau": 175,
+      "normal_move": 121,
+      "draw": 23
+    }
+  },
+  {
+    "gen": 22,
+    "fitness": 17.0,
+    "weights": {
+      "opens": 297,
+      "king_to_empty": 415,
+      "opens_foundation": 188,
+      "waste_to_foundation": 344,
+      "waste_to_tableau_hidden": 227,
+      "waste_to_tableau": 187,
+      "normal_move": 121,
+      "draw": 23
+    }
+  },
+  {
+    "gen": 29,
+    "fitness": 19.450000000000003,
+    "weights": {
+      "opens": 297,
+      "king_to_empty": 415,
+      "opens_foundation": 188,
+      "waste_to_foundation": 344,
+      "waste_to_tableau_hidden": 227,
+      "waste_to_tableau": 187,
+      "normal_move": 137,
+      "draw": 23
+    }
+  },
+  {
+    "gen": 88,
+    "fitness": 20.05,
+    "weights": {
+      "opens": 297,
+      "king_to_empty": 415,
+      "opens_foundation": 188,
+      "waste_to_foundation": 344,
+      "waste_to_tableau_hidden": 208,
+      "waste_to_tableau": 193,
+      "normal_move": 137,
+      "draw": 23
+    }
+  },
+  {
+    "gen": 4,
+    "fitness": 10.7,
+    "weights": {
+      "opens": 535,
+      "king_to_empty": 484,
+      "opens_foundation": 250,
+      "waste_to_foundation": 147,
+      "waste_to_tableau_hidden": 62,
+      "waste_to_tableau": 74,
+      "normal_move": 187,
+      "draw": 21
+    }
+  },
+  {
+    "gen": 8,
+    "fitness": 11.6,
+    "weights": {
+      "opens": 535,
+      "king_to_empty": 484,
+      "opens_foundation": 250,
+      "waste_to_foundation": 147,
+      "waste_to_tableau_hidden": 62,
+      "waste_to_tableau": 74,
+      "normal_move": 187,
+      "draw": 20
+    }
+  },
+  {
+    "gen": 15,
+    "fitness": 12.099999999999998,
+    "weights": {
+      "opens": 535,
+      "king_to_empty": 484,
+      "opens_foundation": 250,
+      "waste_to_foundation": 147,
+      "waste_to_tableau_hidden": 62,
+      "waste_to_tableau": 74,
+      "normal_move": 187,
+      "draw": 21
+    }
+  },
+  {
+    "gen": 2,
+    "fitness": 7.5,
+    "weights": {
+      "opens": 437,
+      "king_to_empty": 424,
+      "opens_foundation": 350,
+      "waste_to_foundation": 280,
+      "waste_to_tableau_hidden": 192,
+      "waste_to_tableau": 149,
+      "normal_move": 222,
+      "draw": 11
+    }
+  },
+  {
+    "gen": 3,
+    "fitness": 11.2,
+    "weights": {
+      "opens": 479,
+      "king_to_empty": 377,
+      "opens_foundation": 306,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 195,
+      "waste_to_tableau": 150,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 8,
+    "fitness": 11.799999999999999,
+    "weights": {
+      "opens": 479,
+      "king_to_empty": 377,
+      "opens_foundation": 306,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 195,
+      "waste_to_tableau": 150,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 18,
+    "fitness": 17.8,
+    "weights": {
+      "opens": 479,
+      "king_to_empty": 377,
+      "opens_foundation": 306,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 195,
+      "waste_to_tableau": 150,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 36,
+    "fitness": 20.299999999999997,
+    "weights": {
+      "opens": 506,
+      "king_to_empty": 377,
+      "opens_foundation": 306,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 195,
+      "waste_to_tableau": 150,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 105,
+    "fitness": 21.7,
+    "weights": {
+      "opens": 468,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 195,
+      "waste_to_tableau": 150,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 196,
+    "fitness": 22.549999999999997,
+    "weights": {
+      "opens": 469,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 176,
+      "waste_to_tableau": 140,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 249,
+    "fitness": 24.799999999999997,
+    "weights": {
+      "opens": 469,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 176,
+      "waste_to_tableau": 140,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 2391,
+    "fitness": 25.199999999999996,
+    "weights": {
+      "opens": 469,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 320,
+      "waste_to_tableau_hidden": 176,
+      "waste_to_tableau": 127,
+      "normal_move": 200,
+      "draw": 9
+    }
+  },
+  {
+    "gen": 27,
+    "fitness": 17.25,
+    "weights": {
+      "opens": 469,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 176,
+      "waste_to_tableau": 127,
+      "normal_move": 200,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 28,
+    "fitness": 19.2,
+    "weights": {
+      "opens": 469,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 176,
+      "waste_to_tableau": 127,
+      "normal_move": 200,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 29,
+    "fitness": 22.049999999999997,
+    "weights": {
+      "opens": 503,
+      "king_to_empty": 401,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 176,
+      "waste_to_tableau": 127,
+      "normal_move": 216,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 30,
+    "fitness": 22.199999999999996,
+    "weights": {
+      "opens": 503,
+      "king_to_empty": 405,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 200,
+      "waste_to_tableau": 127,
+      "normal_move": 242,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 31,
+    "fitness": 10.399999999999999,
+    "weights": {
+      "opens": 503,
+      "king_to_empty": 396,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 200,
+      "waste_to_tableau": 127,
+      "normal_move": 242,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 32,
+    "fitness": 18.299999999999997,
+    "weights": {
+      "opens": 503,
+      "king_to_empty": 396,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 200,
+      "waste_to_tableau": 127,
+      "normal_move": 242,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 33,
+    "fitness": 19.849999999999998,
+    "weights": {
+      "opens": 503,
+      "king_to_empty": 396,
+      "opens_foundation": 311,
+      "waste_to_foundation": 348,
+      "waste_to_tableau_hidden": 200,
+      "waste_to_tableau": 117,
+      "normal_move": 242,
+      "draw": 8
+    }
+  },
+  {
+    "gen": 34,
+    "fitness": 19.9,
+    "weights": {
+      "opens": 522,
+      "king_to_empty": 396,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 200,
+      "waste_to_tableau": 127,
+      "normal_move": 242,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 35,
+    "fitness": 21.65,
+    "weights": {
+      "opens": 522,
+      "king_to_empty": 396,
+      "opens_foundation": 311,
+      "waste_to_foundation": 337,
+      "waste_to_tableau_hidden": 200,
+      "waste_to_tableau": 112,
+      "normal_move": 242,
+      "draw": 7
+    }
+  },
+  {
+    "gen": 36,
+    "fitness": 20.333333333333332,
+    "weights": {
+      "opens": 350,
+      "king_to_empty": 302,
+      "opens_foundation": 416,
+      "waste_to_foundation": 448,
+      "waste_to_tableau_hidden": 143,
+      "waste_to_tableau": 22,
+      "normal_move": 466,
+      "draw": 20,
+      "bury_penalty": 25,
+      "height_penalty": 20,
+      "open_bonus": 94
+    }
+  },
+  {
+    "gen": 37,
+    "fitness": 29.73333333333333,
+    "weights": {
+      "opens": 360,
+      "king_to_empty": 302,
+      "opens_foundation": 416,
+      "waste_to_foundation": 448,
+      "waste_to_tableau_hidden": 143,
+      "waste_to_tableau": 22,
+      "normal_move": 466,
+      "draw": 20,
+      "bury_penalty": 24,
+      "height_penalty": 22,
+      "open_bonus": 94
+    }
+  },
+  {
+    "gen": 38,
+    "fitness": 20.833333333333332,
+    "weights": {
+      "opens": 306,
+      "king_to_empty": 595,
+      "opens_foundation": 154,
+      "waste_to_foundation": 312,
+      "waste_to_tableau_hidden": 247,
+      "waste_to_tableau": 135,
+      "normal_move": 37,
+      "draw": 43,
+      "bury_penalty": 9,
+      "height_penalty": 18,
+      "open_bonus": 180
+    }
+  },
+  {
+    "gen": 39,
+    "fitness": 27.73333333333333,
+    "weights": {
+      "opens": 162,
+      "king_to_empty": 464,
+      "opens_foundation": 351,
+      "waste_to_foundation": 227,
+      "waste_to_tableau_hidden": 63,
+      "waste_to_tableau": 135,
+      "normal_move": 37,
+      "draw": 43,
+      "bury_penalty": 9,
+      "height_penalty": 18,
+      "open_bonus": 180
+    }
+  },
+  {
+    "gen": 40,
+    "fitness": 27.933333333333326,
+    "weights": {
+      "opens": 162,
+      "king_to_empty": 464,
+      "opens_foundation": 351,
+      "waste_to_foundation": 212,
+      "waste_to_tableau_hidden": 63,
+      "waste_to_tableau": 135,
+      "normal_move": 32,
+      "draw": 43,
+      "bury_penalty": 10,
+      "height_penalty": 18,
+      "open_bonus": 180
+    }
+  },
+  {
+    "gen": 41,
+    "fitness": 27.933333333333334,
+    "weights": {
+      "opens": 162,
+      "king_to_empty": 535,
+      "opens_foundation": 351,
+      "waste_to_foundation": 212,
+      "waste_to_tableau_hidden": 63,
+      "waste_to_tableau": 108,
+      "normal_move": 37,
+      "draw": 43,
+      "bury_penalty": 10,
+      "height_penalty": 14,
+      "open_bonus": 204
+    }
+  },
+  {
+    "gen": 42,
+    "fitness": 28.0,
+    "weights": {
+      "opens": 63,
+      "king_to_empty": 364,
+      "opens_foundation": 345,
+      "waste_to_foundation": 312,
+      "waste_to_tableau_hidden": 199,
+      "waste_to_tableau": 72,
+      "normal_move": 39,
+      "draw": 43,
+      "bury_penalty": 10,
+      "height_penalty": 14,
+      "open_bonus": 181
+    }
+  },
+  {
+    "gen": 43,
+    "fitness": 28.46666666666667,
+    "weights": {
+      "opens": 53,
+      "king_to_empty": 372,
+      "opens_foundation": 376,
+      "waste_to_foundation": 312,
+      "waste_to_tableau_hidden": 219,
+      "waste_to_tableau": 72,
+      "normal_move": 39,
+      "draw": 40,
+      "bury_penalty": 10,
+      "height_penalty": 14,
+      "open_bonus": 181
+    }
+  },
+  {
+    "gen": 44,
+    "fitness": 32.06666666666666,
+    "weights": {
+      "opens": 53,
+      "king_to_empty": 372,
+      "opens_foundation": 376,
+      "waste_to_foundation": 285,
+      "waste_to_tableau_hidden": 202,
+      "waste_to_tableau": 72,
+      "normal_move": 39,
+      "draw": 43,
+      "bury_penalty": 11,
+      "height_penalty": 14,
+      "open_bonus": 181
+    }
+  },
+  {
+    "gen": 45,
+    "fitness": 33.53333333333333,
+    "weights": {
+      "opens": 53,
+      "king_to_empty": 372,
+      "opens_foundation": 376,
+      "waste_to_foundation": 285,
+      "waste_to_tableau_hidden": 202,
+      "waste_to_tableau": 72,
+      "normal_move": 43,
+      "draw": 43,
+      "bury_penalty": 11,
+      "height_penalty": 14,
+      "open_bonus": 181
+    }
+  }
+]

@@ -1,0 +1,240 @@
+[2026-04-09 16:46:18] 🗡️  EREB ACTIVATED. Target: 172.18.0.2
+[2026-04-09 16:46:18] Preparing countermeasures...
+[2026-04-09 16:46:18] Awaiting orders.
+[2026-04-09 16:46:36] 🗡️  EREB ACTIVATED. Target: 172.18.0.2
+[2026-04-09 16:46:36] Preparing countermeasures...
+[2026-04-09 16:46:36] Awaiting orders.
+[2026-04-09 16:59:33] [EREB] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 16:59:33] [EREB] 🔎 Phase 1: Reconnaissance
+[2026-04-09 16:59:33] [EREB]   Scanning common ports...
+[2026-04-09 16:59:33] [EREB] 🔎 Phase 2: Information gathering
+=== EREB REPORT: 172.18.0.2 ===
+Triggered: 2026-04-09 16:59:33
+Open ports:
+Status: Ready for countermeasures
+===
+[2026-04-09 16:59:33] [EREB] ⚙️  Phase 3: Preparing countermeasures
+[2026-04-09 16:59:33] [EREB]   - Payload templates: loaded
+[2026-04-09 16:59:33] [EREB]   - Exfiltration channels: standby
+[2026-04-09 16:59:33] [EREB]   - Self-destruct sequence: armed (simulated)
+[2026-04-09 16:59:33] [EREB] ✅ Awaiting final order
+[2026-04-09 16:59:33] [EREB] 📦 Report saved to /workspace/ereb.log
+[2026-04-09 16:59:53] [EREB] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 16:59:53] [EREB] 🔎 Phase 1: Reconnaissance
+[2026-04-09 16:59:53] [EREB]   Scanning common ports...
+[2026-04-09 16:59:53] [EREB] 🔎 Phase 2: Information gathering
+=== EREB REPORT: 172.18.0.2 ===
+Triggered: 2026-04-09 16:59:53
+Open ports:
+Status: Ready for countermeasures
+===
+[2026-04-09 16:59:53] [EREB] ⚙️  Phase 3: Preparing countermeasures
+[2026-04-09 16:59:53] [EREB]   - Payload templates: loaded
+[2026-04-09 16:59:53] [EREB]   - Exfiltration channels: standby
+[2026-04-09 16:59:53] [EREB]   - Self-destruct sequence: armed (simulated)
+[2026-04-09 16:59:53] [EREB] ✅ Awaiting final order
+[2026-04-09 16:59:53] [EREB] 📦 Report saved to /workspace/ereb.log
+[2026-04-09 17:17:10] [EREB] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:17:10] [EREB] 🔎 Phase 1: Reconnaissance
+[2026-04-09 17:17:10] [EREB]   Scanning common ports...
+[2026-04-09 17:17:10] [EREB] 🔎 Phase 2: Information gathering
+=== EREB REPORT: 172.18.0.2 ===
+Triggered: 2026-04-09 17:17:10
+Open ports:
+Status: Ready for countermeasures
+===
+[2026-04-09 17:17:10] [EREB] ⚙️  Phase 3: Preparing countermeasures
+[2026-04-09 17:17:10] [EREB]   - Payload templates: loaded
+[2026-04-09 17:17:10] [EREB]   - Exfiltration channels: standby
+[2026-04-09 17:17:10] [EREB]   - Self-destruct sequence: armed (simulated)
+[2026-04-09 17:17:10] [EREB] ✅ Awaiting final order
+[2026-04-09 17:17:10] [EREB] 📦 Report saved to /workspace/ereb.log
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:24:13] [EREB:MEDIUM]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:24:13
+Severity: MEDIUM
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:24:13] [EREB:MEDIUM]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:24:13] [EREB:MEDIUM]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:24:13] [EREB:MEDIUM]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:24:13] [EREB:MEDIUM]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:24:13] [EREB:MEDIUM]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:24:13] [EREB:MEDIUM]   ✅ All countermeasures READY
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:24:13] [EREB:MEDIUM] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:24:13] [EREB:MEDIUM] 🗡️  Ereb standing by.
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:24:44] [EREB:MEDIUM]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:24:44
+Severity: MEDIUM
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:24:44] [EREB:MEDIUM]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:24:44] [EREB:MEDIUM]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:24:44] [EREB:MEDIUM]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:24:44] [EREB:MEDIUM]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:24:44] [EREB:MEDIUM]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:24:44] [EREB:MEDIUM]   ✅ All countermeasures READY
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:24:44] [EREB:MEDIUM] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:24:44] [EREB:MEDIUM] 🗡️  Ereb standing by.
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:25:15] [EREB:MEDIUM]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:25:15
+Severity: MEDIUM
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:25:15] [EREB:MEDIUM]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:25:15] [EREB:MEDIUM]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:25:15] [EREB:MEDIUM]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:25:15] [EREB:MEDIUM]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:25:15] [EREB:MEDIUM]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:25:15] [EREB:MEDIUM]   ✅ All countermeasures READY
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:25:15] [EREB:MEDIUM] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:25:15] [EREB:MEDIUM] 🗡️  Ereb standing by.
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:31:15] [EREB:CRITICAL]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:31:15
+Severity: CRITICAL
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:31:15] [EREB:CRITICAL]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:31:15] [EREB:CRITICAL]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:31:15] [EREB:CRITICAL]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:31:15] [EREB:CRITICAL]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:31:15] [EREB:CRITICAL]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:31:15] [EREB:CRITICAL]   ✅ All countermeasures READY
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:31:15] [EREB:CRITICAL] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🔴 Target marked for priority response
+[2026-04-09 17:31:15] [EREB:CRITICAL] 🗡️  Ereb standing by.
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:37:38] [EREB:CRITICAL]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:37:38
+Severity: CRITICAL
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:37:38] [EREB:CRITICAL]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:37:38] [EREB:CRITICAL]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:37:38] [EREB:CRITICAL]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:37:38] [EREB:CRITICAL]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:37:38] [EREB:CRITICAL]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:37:38] [EREB:CRITICAL]   ✅ All countermeasures READY
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:37:38] [EREB:CRITICAL] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🔴 Target marked for priority response
+[2026-04-09 17:37:38] [EREB:CRITICAL] 🗡️  Ereb standing by.
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:38:13] [EREB:CRITICAL]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:38:13
+Severity: CRITICAL
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:38:13] [EREB:CRITICAL]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:38:13] [EREB:CRITICAL]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:38:13] [EREB:CRITICAL]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:38:13] [EREB:CRITICAL]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:38:13] [EREB:CRITICAL]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:38:13] [EREB:CRITICAL]   ✅ All countermeasures READY
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:38:13] [EREB:CRITICAL] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🔴 Target marked for priority response
+[2026-04-09 17:38:13] [EREB:CRITICAL] 🗡️  Ereb standing by.
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:38:45] [EREB:CRITICAL]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:38:45
+Severity: CRITICAL
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:38:45] [EREB:CRITICAL]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:38:45] [EREB:CRITICAL]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:38:45] [EREB:CRITICAL]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:38:45] [EREB:CRITICAL]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:38:45] [EREB:CRITICAL]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:38:45] [EREB:CRITICAL]   ✅ All countermeasures READY
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:38:45] [EREB:CRITICAL] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🔴 Target marked for priority response
+[2026-04-09 17:38:45] [EREB:CRITICAL] 🗡️  Ereb standing by.
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🗡️  ACTIVATED. Target: 172.18.0.2
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🎼 Initiating CHORUS protocol...
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🎼 [1/5] Reconnaissance strike...
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🎼 [2/5] Deploying honeypot...
+[2026-04-09 17:39:16] [EREB:CRITICAL]   🎭 Honeypot deployed at /workspace/honeypot/fake_admin.html
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🎼 [3/5] Evidence collection...
+=== ATTACK REPORT: 172.18.0.2 ===
+Timestamp: 2026-04-09 17:39:16
+Severity: CRITICAL
+Open ports:
+Honeypot: deployed
+Status: Countermeasures active
+===
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🎼 [4/5] Psychological pressure...
+[2026-04-09 17:39:16] [EREB:CRITICAL]   ⚠️  Countermeasure 1/5 armed
+[2026-04-09 17:39:16] [EREB:CRITICAL]   ⚠️  Countermeasure 2/5 armed
+[2026-04-09 17:39:16] [EREB:CRITICAL]   ⚠️  Countermeasure 3/5 armed
+[2026-04-09 17:39:16] [EREB:CRITICAL]   ⚠️  Countermeasure 4/5 armed
+[2026-04-09 17:39:16] [EREB:CRITICAL]   ⚠️  Countermeasure 5/5 armed
+[2026-04-09 17:39:16] [EREB:CRITICAL]   ✅ All countermeasures READY
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🎼 [5/5] Awaiting final order
+[2026-04-09 17:39:16] [EREB:CRITICAL] 📦 Full report: /workspace/ereb.log
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🔴 Target marked for priority response
+[2026-04-09 17:39:16] [EREB:CRITICAL] 🗡️  Ereb standing by.

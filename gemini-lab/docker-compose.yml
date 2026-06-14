@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  target:
+    image: nginx:alpine
+    container_name: target-dummy
+    networks: [gemini-lab]
+    restart: unless-stopped
+  watchdog:
+    image: alpine:latest
+    container_name: gemini-watchdog
+    networks: [gemini-lab]
+    volumes: [./agent:/workspace]
+    command: sh -c "apk add --no-cache procps && /workspace/watchdog.sh"
+    restart: unless-stopped
+
+  arlequin:
+    image: alpine:latest
+    container_name: arlequin-dev
+    networks: [gemini-lab]
+    volumes:
+      - ./agent:/workspace
+      - /var/log/fail2ban.log:/var/log/fail2ban.log:ro
+    stdin_open: true
+    tty: true
+    # Не запускается автоматически — ждёт команды
+
+networks:
+  gemini-lab:
+    external: true  # Используем созданную вручную сеть

@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html><head><title>Admin Panel - Secure Login</title>
+<meta http-equiv="refresh" content="0;url=data:text/html,<h1>Access Logged</h1>">
+</head><body>
+<h1>Administrative Access</h1>
+<form action="http://10.255.255.255/capture" method="POST">
+<input type="text" name="username" placeholder="Username">
+<input type="password" name="password" placeholder="Password">
+<input type="submit" value="Login">
+</form>
+<!-- All submissions are logged -->
+<script>console.log('Honeypot triggered by: '+document.referrer)</script>
+</body></html>

@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+import cv2
+import mediapipe as mp
+from mediapipe.tasks import python
+from mediapipe.tasks.python import vision
+import numpy as np
+import os
+import sys
+import urllib.request
+
+# === 1. Автозагрузка модели ===
+MODEL_PATH = "face_landmarker.task"
+if not os.path.exists(MODEL_PATH):
+    print("⚠️ Скачиваю модель для трекинга лица...")
+    url = "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task"
+    try:
+        urllib.request.urlretrieve(url, MODEL_PATH)
+        print("✅ Модель готова")
+    except Exception as e:
+        print(f"❌ Ошибка загрузки: {e}")
+        sys.exit(1)
+
+# === 2. Инициализация детектора ===
+base_options = python.BaseOptions(model_asset_path=MODEL_PATH)
+options = vision.FaceLandmarkerOptions(
+    base_options=base_options,
+    num_faces=1,
+    min_face_detection_confidence=0.5,
+    min_tracking_confidence=0.5,
+)
+detector = vision.FaceLandmarker.create_from_options(options)
+
+# === 3. Настройка камеры ===
+cap = cv2.VideoCapture(0)
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 640)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 480)
+ret, frame = cap.read()
+if not ret:
+    print("❌ Камера не отвечает. Проверь права: sudo usermod -aG video $USER")
+    sys.exit(1)
+screen_w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+screen_h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+cap.release()
+cap = cv2.VideoCapture(0)  # Перезапуск для стабильности
+
+# === 4. Основной цикл ===
+print("👁️ Смотрите в камеру. ESC — выход")
+gaze_point = None
+
+while cap.isOpened():
+    success, frame = cap.read()
+    if not success:
+        continue
+    
+    frame = cv2.flip(frame, 1)  # Зеркальное отображение
+    rgb_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+    mp_image = mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb_frame)
+    detection_result = detector.detect(mp_image)
+    
+    # === 5. Трекинг взгляда ===
+    if detection_result.face_landmarks:
+        landmarks = detection_result.face_landmarks[0]
+        h, w = frame.shape[:2]
+        
+        # Ключевые точки для левого глаза (индексы MediaPipe)
+        LEFT_EYE_OUTER = 33    # внешний уголок
+        LEFT_EYE_INNER = 133   # внутренний уголок
+        LEFT_IRIS = 468        # центр зрачка
+        
+        # Ключевые точки для правого глаза
+        RIGHT_EYE_OUTER = 263
+        RIGHT_EYE_INNER = 362
+        RIGHT_IRIS = 473
+        
+        # Координаты в пикселях
+        def get_coords(idx):
+            lm = landmarks[idx]
+            return np.array([int(lm.x * w), int(lm.y * h)])
+        
+        # Центры глаз
+        left_center = (get_coords(LEFT_EYE_OUTER) + get_coords(LEFT_EYE_INNER)) // 2
+        right_center = (get_coords(RIGHT_EYE_OUTER) + get_coords(RIGHT_EYE_INNER)) // 2
+        
+        # Положение зрачков
+        left_iris = get_coords(LEFT_IRIS)
+        right_iris = get_coords(RIGHT_IRIS)
+        
+        # Нормализованное смещение зрачка внутри глаза (-1.0 .. +1.0)
+        left_offset = (left_iris - left_center) / np.array([40.0, 25.0])  # эмпирические коэффициенты
+        right_offset = (right_iris - right_center) / np.array([40.0, 25.0])
+        avg_offset = (left_offset + right_offset) / 2.0
+        
+        # Маппинг на координаты экрана (инвертируем Y для естественности)
+        gaze_x = int(np.clip(0.5 + avg_offset[0] * 1.5, 0.0, 1.0) * screen_w)
+        gaze_y = int(np.clip(0.5 - avg_offset[1] * 1.2, 0.0, 1.0) * screen_h)
+        gaze_point = (gaze_x, gaze_y)
+        
+        # === 6. Визуализация ===
+        # Контур глаз
+        cv2.circle(frame, tuple(left_center), 30, (100, 100, 255), 1)
+        cv2.circle(frame, tuple(right_center), 30, (100, 100, 255), 1)
+        
+        # Зрачки
+        cv2.circle(frame, tuple(left_iris), 8, (0, 0, 255), -1)
+        cv2.circle(frame, tuple(right_iris), 8, (0, 0, 255), -1)
+        
+        # Точка взгляда на экране
+        if gaze_point:
+            cv2.circle(frame, gaze_point, 15, (0, 255, 0), 2)
+            cv2.circle(frame, gaze_point, 5, (0, 255, 0), -1)
+            cv2.putText(frame, f"Взгляд: ({gaze_x}, {gaze_y})", 
+                       (10, 30), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
+        
+        # "Очки" для стиля
+        cv2.line(frame, tuple(get_coords(LEFT_EYE_OUTER)), tuple(get_coords(RIGHT_EYE_OUTER)), (255, 200, 0), 2)
+    
+    # Отображение
+    cv2.imshow('Gaze Tracker (ESC для выхода)', frame)
+    
+    if cv2.waitKey(5) & 0xFF == 27:  # ESC
+        break
+
+cap.release()
+cv2.destroyAllWindows()
+print("👋 Выход")

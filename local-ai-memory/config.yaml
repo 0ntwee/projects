@@ -1,0 +1,9 @@
+model: "qwen2.5:1.5b-instruct-q4_K_M"
+ollama_url: "http://localhost:11434/api/generate"
+memory_dir: "memory"
+obsidian_vault: "/home/ontwe/Documents/vault"  # ← укажи свой путь
+max_context_items: 8
+max_obsidian_results: 3
+enable_edit_confirm: true
+search_mode: "keyword"
+auto_extract_facts: true
