@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.log
+*.bin
+chroma.sqlite3
+.stfolder/
+*.sync-conflict-*
