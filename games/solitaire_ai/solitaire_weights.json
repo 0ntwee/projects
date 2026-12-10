@@ -1,0 +1,13 @@
+{
+  "opens": 53,
+  "king_to_empty": 372,
+  "opens_foundation": 376,
+  "waste_to_foundation": 285,
+  "waste_to_tableau_hidden": 202,
+  "waste_to_tableau": 72,
+  "normal_move": 43,
+  "draw": 43,
+  "bury_penalty": 11,
+  "height_penalty": 14,
+  "open_bonus": 181
+}
